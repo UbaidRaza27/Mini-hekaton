@@ -1,0 +1,255 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.navbar img {
+    height: 40px;
+}
+
+.Header {
+    margin-top: 140px;
+    position: relative;
+    padding-top: 100px;
+}
+
+.Header img {
+    width: 531px;
+    height: 426px;
+    position: absolute;
+    right: 10px;
+    top: 0px;
+}
+
+.believes {
+    display: flex;
+    margin-top: 200px;
+}
+
+.believes-box {
+    text-align: center;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 10px 36px 0px, rgba(0, 0, 0, 0.06) 0px 0px 0px 1px;
+    padding: 100px;
+    margin-top: 50px;
+}
+
+.believes-context {
+    margin-left: 20px;
+    margin-top: 80px;
+}
+
+.believes-context h2 {
+    margin-left: 30px;
+    font-weight: bold;
+}
+
+.col1 {
+    display: flex;
+    justify-content: center;
+    background-color: #FBCFE8;
+    position: relative;
+    border-radius: 15px;
+    margin-top: 80px;
+    height: 400px;
+    
+
+}
+
+.col1 h3 {
+    position: absolute;
+    top: 30px;
+    left: 45px;
+    font-weight: 700;
+}
+
+.col1 p {
+    position: absolute;
+    top: 75px;
+    left: 45px;
+    padding-right: 10px;
+}
+
+.col1 img {
+    position: absolute;
+    bottom: 30px;
+    left: 120px;
+}
+
+.col2 {
+    display: flex;
+    justify-content: center;
+    background-color:#BFDBFE;
+    position: relative;
+    border-radius: 15px;
+    margin-top: 80px;
+    height: 400px;
+    
+
+}
+
+.col2 h3 {
+    position: absolute;
+    top: 30px;
+    left: 45px;
+    font-weight: 700;
+}
+
+.col2 p {
+    position: absolute;
+    top: 75px;
+    left: 45px;
+    padding-right: 30px;
+}
+
+.col2 img {
+    width: 250px;
+    position: absolute;
+    bottom: 40px;
+    left: 90px;
+}
+
+.col3 {
+    display: flex;
+    justify-content: center;
+    background-color:#FEF08A;
+    position: relative;
+    border-radius: 15px 15px 0px 0px;
+    margin-top: 80px;
+    height: 400px;
+}
+
+.col3 h3 {
+    position: absolute;
+    top: 30px;
+    left: 35px;
+    font-weight: 700;
+}
+
+.col3 p {
+    position: absolute;
+    top: 75px;
+    left: 35px;
+    padding-right: 30px;
+}
+
+.col3 img {
+    width: 250px;
+    position: absolute;
+    bottom: -20px;
+    left: 90px;
+}
+
+.col4 {
+    display: flex;
+    justify-content: center;
+    background-color:#FED7AA;
+    position: relative;
+    border-radius: 15px;
+    margin-top: 20px;
+    height: 400px;
+}
+
+.col4 h3 {
+    position: absolute;
+    top: 30px;
+    left: 35px;
+    font-weight: 700;
+}
+
+.col4 p {
+    position: absolute;
+    top: 75px;
+    left: 35px;
+    padding-right: 30px;
+}
+
+.col4 img {
+    width: 200px;
+    position: absolute;
+    bottom: 40px;
+    left: 125px;
+}
+
+.col5 {
+    display: flex;
+    justify-content: center;
+    background-color:#E9D5FF;
+    position: relative;
+    border-radius: 15px;
+    margin-top: 20px;
+    height: 400px;
+}
+
+.col5 h3 {
+    position: absolute;
+    top: 30px;
+    left: 35px;
+    font-weight: 700;
+}
+
+.col5 p {
+    position: absolute;
+    top: 75px;
+    left: 35px;
+    padding-right: 30px;
+}
+
+.col5 img {
+    width: 300px;
+    position: absolute;
+    bottom: 40px;
+    left: 60px;
+}
+
+.col6 {
+    background-color: #FEF08A;
+    height: 420px;
+    border-radius: 0px 0px 16px 15px;
+}
+
+.Journey {
+    display: flex;
+    margin-top: 80px;
+}
+
+.Journey img {
+    width: 600px;   
+}
+
+.Journey h1 {
+    font-weight: bold;
+}
+
+.Journey p {
+    padding-right: 60px;
+    font-weight: 400;
+}
+
+.Journey-content {
+    margin-top: 50px;
+}
+
+.Missionhead h1 {
+    font-weight: bold;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.mission-context { 
+    display: flex;
+    margin-top: 50px;
+}
+
+.mission-context h3 {
+    color: #6851FF;
+    font-weight: bold;
+}
+
+.mission-context p {
+    margin-top: 10px;
+}
+
+.news-grid {
+
+}
